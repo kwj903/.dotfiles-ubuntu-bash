@@ -1,0 +1,13 @@
+*.swp
+*.swo
+.DS_Store
+.vscode/
+
+# secrets
+.env
+.env.*
+secret*
+private*
+
+# local-only files
+*.local

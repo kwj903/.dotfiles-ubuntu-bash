@@ -1,0 +1,71 @@
+" ===== 기본 =====
+set nocompatible
+syntax on
+filetype plugin indent on
+
+set encoding=utf-8
+set number
+set relativenumber
+set showcmd
+set ruler
+set cursorline
+set wrap
+set linebreak
+
+" ===== 들여쓰기 =====
+set tabstop=4
+set shiftwidth=4
+set softtabstop=4
+set expandtab
+set autoindent
+set smartindent
+
+" ===== 검색 =====
+set ignorecase
+set smartcase
+set incsearch
+set hlsearch
+
+" ===== 편집 편의 =====
+set backspace=indent,eol,start
+set hidden
+set history=1000
+set undofile
+set mouse=a
+
+" 시스템 클립보드 사용 (지원되는 경우)
+set clipboard=unnamedplus
+
+" ===== 화면 =====
+set termguicolors
+set showmatch
+set scrolloff=5
+set laststatus=2
+
+" ===== 공백 표시 =====
+set list
+set listchars=tab:>-,trail:·,extends:>,precedes:<,nbsp:+
+
+" ===== 파일 처리 =====
+set nobackup
+set nowritebackup
+set noswapfile
+
+" ===== 명령 완성 =====
+set wildmenu
+set wildmode=longest:full,full
+
+" ===== 단축 매핑 =====
+let mapleader=" "
+
+" 검색 하이라이트 빠르게 끄기
+nnoremap <leader>h :nohlsearch<CR>
+
+" 저장
+nnoremap <leader>w :w<CR>
+
+" 종료
+nnoremap <leader>q :q<CR>
+
+" 저장 후 종료
+nnoremap <leader>x :wq<CR>

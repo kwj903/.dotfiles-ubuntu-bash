@@ -1,0 +1,19 @@
+# ls 계열
+alias ls='eza'
+alias ll='eza -lah'
+alias lt='eza --tree --level=2'
+
+# cat 대체
+if command -v batcat >/dev/null 2>&1 && ! command -v bat >/dev/null 2>&1; then
+  alias bat='batcat'
+fi
+
+# git
+alias gs='git status'
+alias ga='git add'
+alias gc='git commit'
+alias gp='git pull'
+alias gl='git log --oneline --graph --decorate'
+
+# zoxide shortcut
+alias j='z'
